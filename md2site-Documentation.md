@@ -4,6 +4,7 @@ This is the documentation for [md2site.com](md2site.com). On the right you can f
 ## General
 ### What is md2site?
 md2site is a `markdown to static website` generator. You define the content in [markdown](https://www.markdownguide.org/basic-syntax/), select a template, and the generator creates a website from your markdown and hosts it for you. You can then either use the `.md2site.com` url or link your own domain.
+![](https://firebasestorage.googleapis.com/v0/b/md2site.appspot.com/o/GitHubWiki%2Fside-by-side-editor.png?alt=media&token=9dfe6442-848c-4c9d-8170-3f57120b944f)
 
 ### What is Markdown?
 [markdownguide.org](https://www.markdownguide.org/basic-syntax/)
