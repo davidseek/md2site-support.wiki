@@ -1,4 +1,4 @@
-## Welcome
+# Welcome
 This is the documentation for [md2site.com](md2site.com). On the right you can find pages, sorted by category of what it is documenting. We're going to continuously add new sections based on frequently asked questions. 
 
 ## General
