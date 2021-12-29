@@ -1,5 +1,5 @@
 ## Welcome
-This is the documentation for [md2site.com](md2site.com). On the right you can find pages, sorted by category of what it is documenting. We're going to continuously add new sections based on frequently asked questions. 
+This is the documentation for [md2site.com](md2site.com). Here you can find information on how to create a static website with md2site. We're going to continuously add new sections based on frequently asked questions. 
 
 ## General
 ### What is md2site?
@@ -11,7 +11,7 @@ md2site is a `markdown to static website` generator. You define the content in [
 
 ## Pricing
 ### What's the pricing?
-A subscription for a static website is `$9.99 per year`. You can create as many websites as you like within a single user account. Each website requires a subscription.
+A subscription for a static website is priced at `$9.99 **per year**`. You can create as many websites as you like within a single user account. Each website requires a subscription.
 
 ### How do I cancel my subscription?
 You can cancel your subscription at any time at the `Settings` of your website. Open the website, click the `Corg Button` and click `Cancel Subscription`. The subscription will expire at the end of your billing period. You'll continue to have full access to all services until then. The page will link back to `md2site.com` afterwards.
