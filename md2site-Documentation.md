@@ -23,7 +23,7 @@ md2site offers DNS access to all projects.
 4) Follow the On-screen instructions. It's important, that you add all DNS parameters as described. If you don't know how, create a help request (Issue), and we'll help you and create a tutorial for your specific domain provider.
 
 #### My SSH isn't working
-If y 
+This might be a propagation issue. Most provider take up to 24 hours to load and store the proper DNS values. Just wait a bit, md2site will automatically retry to set the SSL certificate. 
 
 ## Pricing
 ### What's the pricing?
