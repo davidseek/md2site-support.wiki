@@ -9,6 +9,22 @@ md2site is a `markdown to static website` generator. You define the content in [
 ### What is Markdown?
 [markdownguide.org](https://www.markdownguide.org/basic-syntax/)
 
+### How to get started
+Getting started with md2site is as simple as 1-2-3.
+1) Create a user account
+2) Create a new project
+3) Write your content and press save. Your changes are now deployed to production.
+
+### How to link your own domain
+md2site offers DNS access to all projects. 
+1) Open the desired project
+2) Press the Settings button (corg)
+3) In the **Premium** section, find **Edit DNS Status**
+4) Follow the On-screen instructions. It's important, that you add all DNS parameters as described. If you don't know how, create a help request (Issue), and we'll help you and create a tutorial for your specific domain provider.
+
+#### My SSH isn't working
+If y 
+
 ## Pricing
 ### What's the pricing?
 A subscription for a static website is priced at `$9.99 per year`. You can create as many websites as you like within a single user account. Each website requires a subscription.
