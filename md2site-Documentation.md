@@ -15,12 +15,19 @@ Getting started with md2site is as simple as 1-2-3.
 2) Create a new project
 3) Write your content and press save. Your changes are now deployed to production.
 
-### How to link your own domain
-md2site offers DNS access to all projects. 
+### Hot to customize the Style of a template
+md2site offers **JavaScript injection** for all Premium projects.
 1) Open the desired project
 2) Press the Settings button (corg)
-3) In the **Premium** section, find **Edit DNS Status**
-4) Follow the On-screen instructions. It's important, that you add all DNS parameters as described. If you don't know how, create a help request (Issue), and we'll help you and create a tutorial for your specific domain provider.
+3) In the **Premium** section, find and select **Edit Script**
+4) Add whatever [styling you would like to override](https://stackoverflow.com/questions/20954715/how-to-override-the-properties-of-a-css-class-using-another-css-class/20954771). Reach out if you need help. 
+
+### How to link your own domain
+md2site offers **DNS access** to all Premium projects.
+1) Open the desired project
+2) Press the Settings button (corg)
+3) In the **Premium** section, find and select **Edit DNS Status**
+4) Follow the On-screen instructions. It's important, that you add all DNS parameters as described. If you don't know how, [create a help request (Issue)](https://github.com/davidseek/md2site-support/issues), and we'll help you and create a tutorial for your specific domain provider.
 
 #### My SSH isn't working
 This might be a propagation issue. Most provider take up to 24 hours to load and store the proper DNS values. Just wait a bit, md2site will automatically retry to set the SSL certificate. 
