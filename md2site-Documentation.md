@@ -38,6 +38,10 @@ To update the background and text color, paste the follow script snipped into th
 }
 </style>
 ```
+This code snipped adds a `style` tag. In there we're setting all text colors (`color`), of all website elements (`*`) to the color hex of `#121211`. And the `background` color to `white`. For dark mode we're reversing setting the opposite. The result will be a dark gray text on white in light mode, and a dark gray background with light text in dark mode. 
+
+
+You can use pages like [coolor.co](https://coolors.co/) to find a color's hex code you like.
 
 ### How to link your own domain
 md2site offers **DNS access** to all Premium projects.
