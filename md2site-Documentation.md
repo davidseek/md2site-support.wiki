@@ -22,6 +22,23 @@ md2site offers **JavaScript injection** for all Premium projects.
 3) In the **Premium** section, find and select **Edit Script**
 4) Add whatever [styling you would like to override](https://stackoverflow.com/questions/20954715/how-to-override-the-properties-of-a-css-class-using-another-css-class/20954771). Reach out if you need help. 
 
+#### Example: How to customize background and text color
+To update the background and text color, paste the follow script snipped into the textfield:
+```js
+<style>
+* {
+    color: #121211 !important;
+    background: white !important;
+}
+@media (prefers-color-scheme: dark) {
+  * {
+    color: white !important;
+    background: #121211 !important;
+  }
+}
+</style>
+```
+
 ### How to link your own domain
 md2site offers **DNS access** to all Premium projects.
 1) Open the desired project
