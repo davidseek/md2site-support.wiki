@@ -40,6 +40,22 @@ To update the background and text color, paste the follow script snipped into th
 ```
 This code snipped adds a `style` tag. In there we're setting all text colors (`color`), of all website elements (`*`) to the color hex of `#121211`. And the `background` color to `white`. For dark mode we're reversing setting the opposite. The result will be a dark gray text on white in light mode, and a dark gray background with light text in dark mode. 
 
+To set the background and text color to the same values in dark and light mode, you'd set the style to something like this:
+```js
+<style>
+* {
+    color: white !important;
+    background: #121211 !important;
+}
+@media (prefers-color-scheme: dark) {
+  * {
+    color: white !important;
+    background: #121211 !important;
+  }
+}
+</style>
+```
+Now the background is dark gray in light and dark mode, and the text color white in both modes.
 
 You can use pages like [coolor.co](https://coolors.co/) to find a color's hex code you like.
 
