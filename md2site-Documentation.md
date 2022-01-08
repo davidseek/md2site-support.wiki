@@ -40,6 +40,8 @@ To update the background and text color, paste the follow script snipped into th
 ```
 This code snipped adds a `style` tag. In there we're setting all text colors (`color`), of all website elements (`*`) to the color hex of `#121211`. And the `background` color to `white`. For dark mode we're reversing setting the opposite. The result will be a dark gray text on white in light mode, and a dark gray background with light text in dark mode. 
 
+![Code Injection Modal](https://firebasestorage.googleapis.com/v0/b/md2site.appspot.com/o/GitHubWiki%2Fcode-injection.png?alt=media&token=8738c898-ba03-4a37-a672-4d5317a84820)
+
 To set the background and text color to the same values in dark and light mode, you'd set the style to something like this:
 ```js
 <style>
