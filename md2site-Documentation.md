@@ -15,7 +15,21 @@ Getting started with md2site is as simple as 1-2-3.
 2) Create a new project
 3) Write your content and press save. Your changes are now deployed to production.
 
-### Hot to customize the Style of a template
+### How to add Sub Pages
+Every project contains a `Main` Page, the Main Page is hosted under `index.html`. To create a new one, click `+ Add Sub Page`. The name you enter will become the URL. If you name your Sub Page `Foo Bar`, then the file will be hosted under `/foo-bar.html`.
+
+On your Main Page, you can then create a link to your Sub Page:
+```md
+## This is my Main Page
+- [Click here for Foo Bar](https://my-domain.com/foo-bar.html)
+```
+And to navigate back to the Main Page, just add a back button to the top of the Sub Page, that links back to your parent domain:
+```md
+## This is Foo Bar
+- [Back](https://my-domain.com)
+```
+
+### How to customize the Style of a template
 md2site offers **JavaScript injection** for all Premium projects.
 1) Open the desired project
 2) Press the Settings button (corg)
