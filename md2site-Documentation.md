@@ -37,7 +37,7 @@ In the Text editor, just add (anywhere in your Markdown text):
 <div id="readmore><div>
 ```
 ![Screenshot of Anchor Text](https://firebasestorage.googleapis.com/v0/b/md2site.appspot.com/o/GitHubWiki%2FScreen%20Shot%202022-01-11%20at%203.51.43%20PM.png?alt=media&token=c3871d0b-0ae7-408b-ba0f-dd087ce4e955)
-That will create an invisible Anchor tag, that you can use like so: domain.com/sub#readmore
+That will create an invisible Anchor tag, that you can use like so: `domain.com/sub#readmore`
 
 ### How to customize the Style of a template
 md2site offers **JavaScript injection** for all Premium projects.
