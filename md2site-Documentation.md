@@ -29,6 +29,16 @@ And to navigate back to the Main Page, just add a back button to the top of the 
 - [Back](https://my-domain.com)
 ```
 
+#### How to link to a specific Anchor on a Sub Page
+You can jump to a desired part of your page by using an Anchor tag.
+In the Text editor, just add (anywhere in your Markdown text):
+
+```md
+<div id="readmore><div>
+```
+
+That will create an invisible Anchor tag, that you can use like so: domain.com/sub#readmore
+
 ### How to customize the Style of a template
 md2site offers **JavaScript injection** for all Premium projects.
 1) Open the desired project
